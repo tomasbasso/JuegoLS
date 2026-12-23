@@ -1,0 +1,12 @@
+# Fotos con datos de clientes y archivos de trabajo: no se publican
+/referencias/
+/*.jpeg
+/*.glb
+/NUEVO-PROYECTO.md
+/.claude/
+.DS_Store
+
+# Avatares de personas que todavía no dieron permiso
+/modelos/chica.glb
+/modelos/senor.glb
+/modelos/senora.glb
